@@ -1,0 +1,301 @@
+﻿ID,Image Number,Modality,Organ System ,Question,Ground Truth
+Q1,EM_01,MRI,BRAIN,Is the lesion showed with an arrow in the left or right hemisphere?,Left hemisphere
+Q2,EM_02,MRI,BRAIN,"Given the relative positions of A and B, in which cerebral hemisphere is the ring-enhancing lesion located?",B
+Q3,EM_03,MRI,BRAIN,What is the Mark X ,X' is showing left crus cerebri
+Q4,EM_04,MRI,BRAIN,What ciricle is the fourth ventricle ,Yellow circle 
+Q5,EM_05,MRI,BRAIN,What is point A?,Frontal horn of the right lateral ventricle
+Q6,EM_05,MRI,BRAIN,"""What is the position of point A in reference to B?”",It is located at the same hemisphere inferior to point A representing body of the right lateral ventricle
+Q7,EM_06,X-RAY,CHEST,What is point B?,Trachea
+Q8,EM_06,X-RAY,CHEST,"""What is the position of point A in reference to B?”",Point A is located right to the point B
+Q9,EM_07,CT,ABDOMEN,"Tell which color represents what: Blue, Red, & yellow.","Blue tract: Portal vein, Red circle: Inferior vena cava axial slice, Yellow circle: Abdominal aorta axial slice"
+Q10,EM_08,CT,THORAX,What is the Mark X ,X is marking the left ventricle of the heart
+Q11,EM_09,CT,THORAX,What is point A?,A: Thoracic aorta
+Q12,EM_09,CT,THORAX,What is point B?,B: Vertebra
+Q13,EM_09,CT,THORAX,"""What is the position of point B in reference to A?”",B is located posterior to point A
+Q14,EM_10,CT,PANCREAS,What is point A?,A is marking the head of the pancreas
+Q15,EM_11,CT,PANCREAS,What is point B?,B is marking the body of the pancreas
+Q16,EM_11,CT,PANCREAS,What is point C?,C is marking the tail of the pancreas
+Q17,EM_12,CT,THORAX,What is point A?,A is right main bronchus
+Q18,EM_12,CT,THORAX,What is point B?,B is left main bronchus
+Q19,EM_12,CT,THORAX,Tell which color represents what: Red area & Blue area.,"Red area: Left lung upper lobe, Blue area: Left Lung lower lobe"
+Q20,EM_13,CT,THORAX,What is the blue arrow representeing ,Blue arrow is left oblique fissure
+Q21,EM_14,CT,VERTEBRA,What is A?,A is body of thoracic vertebra
+Q22,EM_14,CT,VERTEBRA,What is B?,B is spinous process of thoracic vertebra
+Q23,EM_15,CT,ABDOMEN,Which letter is indicating upper pole of left kidney?,A is indicating upper pole of left kidney
+Q24,EM_15,CT,ABDOMEN,Which letter is indicating lower pole of left kidney?,B is indicating lower pole of left kidney
+Q25,EM_15,CT,ABDOMEN,What is the location of hypodense cyst of the left kidney indicated by an arrow,Cyst is located at middle zone of the left kidney
+Q26,EM_16,X-RAY,SCOUT OF THE BODY,What is the arrow indicating towards and where is the area located,Hip prosthesis is indicated by an arrow and located at the right hip.
+Q27,EM_16,X-RAY,SCOUT OF THE BODY,What is point A?,A is left femur
+Q28,EM_17,CT,THORAX,What area is colored in green and red,"Trachea is colored with red, esophagus is colored with green"
+Q29,EM_18,CT,THORAX,What is the location of esophagus (B) in reference to trachea (A) ,The esophagus (B) is located posterior to the cervical part of trachea (A)
+Q30,EM_19,MRI,BRAIN,What is the point B?,B is head of caudate nucleus
+Q31,EM_19,MRI,BRAIN,What is the point A?,A is thalamus
+Q32,EM_20,MRI,BRAIN,Which structure is superior to lateral ventricle (A) highlighted by yellow,Corpus callosum is superior to lateral ventricle (A) highlighted by yellow
+Q33,EM_21,CT,ABDOMEN,Which part of the colon is indicated with A,A is descending colon
+Q34,EM_21,CT,ABDOMEN,What is B?,B is stomach
+Q35,EM_22,CT,THORAX,What is the structure indicated with white arrows?,White arrows:Minor fissure of right lung
+Q36,EM_22,CT,THORAX,What is the structure indicated with red arrows?,Red arrows: Major fissure of right lung
+Q37,EM_23,CT,ABDOMEN,What is A?,A: Inferior vena cava
+Q38,EM_23,CT,ABDOMEN,What is B?,B: Aorta
+Q39,EM_23,CT,ABDOMEN,What is the relation of aorta (B) in reference to inferior vena cava (A),Aorta is located at the left side of inferior vena cava
+Q40,EM_24,CT,BRAIN,What is A?,A is indicating right temporal lobe
+Q41,EM_24,CT,BRAIN,Indicate the left occipital lobe,B is indicating left occipital lobe
+Q42,EM_25,CT,PELVIS,What is the structure B?,B is psoas major muscle
+Q43,EM_25,CT,PELVIS,Where is B located in relation to A?,B is located at both lateral sides of A (Vertebral body)
+Q44,EM_26,MRI,BREAST,Which breast is operated?,Right breast is operated (A)
+Q45,EM_27,MRI,BREAST,What is point B?,B is liver
+Q46,EM_28,CT,ABDOMEN,What is point B?,B is liver
+Q47,EM_28,CT,ABDOMEN,Which structure is anterior to the liver?,Transverse colon (A) is located anterior to the liver
+Q48,EM_29,CT,NECK,What is the side of the thyroid nodule outlined in yellow?,Right thyroid lobe
+Q49,EM_30,CT,NECK,Where is B originating from?,B is aorta and originating from left ventricle
+Q50,EM_30,CT,NECK,What is C?,C is brachiocephalic trunk
+Q51,EM_31,CT,BREAST,Is the breast implant (x) located in the left or right breast?,X is at left
+Q52,EM_32,MRI,BRAIN,What color circle indicates sagittal sinnus,Yellow circle: Superior Sagittal sinus
+Q53,EM_32,MRI,BRAIN,What are the structures labeled with red circle?,Red circle: Transverse sinus
+Q54,EM_33,MRI,HEAD,What structure is highlighted with yellow?,Yellow: Right inferior nasal concha
+Q55,EM_33,MRI,HEAD,What structure is highlighted with red?,Red: Middle nasal concha
+Q56,EM_34,MRI,HEAD,What is C?,C: Right maxillary sinus
+Q57,EM_34,MRI,HEAD,What is D?,D: Right orbita
+Q58,BK_01,CT,THORAX,What structure is labeled A?,Aorta   
+Q59,BK_02,CT,ABDOMEN,Which label corresponds to the vertebral body in this image?,B
+Q60,BK_02,CT,ABDOMEN,What structure is labeled C?,Spleen
+Q61,BK_03,X-RAY,THORAX,What device is indicated by the red arrow?,Cardiac pacemaker
+Q62,BK_03,X-RAY,THORAX,Which side of the chest is the device located?,Left side of the chest
+Q63,BK_04,MRI,BRAIN,What structure is labeled A?,Left eye globe
+Q64,BK_04,MRI,BRAIN,What structure is indicated by the arrow?,Right optic nerve
+Q65,BK_04,MRI,BRAIN,"Which MRI sequence is shown in this image, FLAIR or T1-weighted?",FLAIR
+Q66,BK_05,MRI,BRAIN,What structure is indicated by the arrow?,Cerebellar hemisphere
+Q67,BK_06,MRI,BRAIN,What part of the ventricular system is labeled 1?,Anterior horn of the right lateral ventricle
+Q68,BK_06,MRI,BRAIN,"Which diffusion MRI sequence is shown in this image, DWI or ADC ?",ADC 
+Q69,BK_06,MRI,BRAIN,"Which of the labels 1, 2, 3, and 4 correspond to the posterior horns of the lateral ventricles?",3 and 4
+Q70,BK_07,CT,ABDOMEN,What organ is indicated by the arrow?,Gallbladder
+Q71,BK_07,CT,ABDOMEN,Which side of the abdomen is the gallbladder located?,Right
+Q72,BK_08,CT,ABDOMEN,Which label corresponds to the pancreas in this image?,4
+Q73,BK_08,CT,ABDOMEN,What organ is labeled 3?,Right kidney
+Q74,BK_09,CT,THORAX,What structure is labeled A?,Ascending thoracic aorta
+Q75,BK_10,CT,THORAX,Which label corresponds to the tracheal bifurcation in this image?,2
+Q76,BK_10,CT,THORAX,"Which imaging plane is shown in this CT image, axial, coronal, or sagittal?",Coronal
+Q77,BK_11,CT,ABDOMEN,Which label  corresponds to the right kidney in this image?,Label A
+Q78,BK_12,CT,THORAX,What structure is indicated by the arrow?,Spinous process of the thoracic vertebra
+Q79,BK_13,X-RAY,THORAX,What bone is indicated by the arrow?,Right clavicle
+Q80,BK_14,CT,ABDOMEN,What structure is indicated by the arrow?,Left adrenal gland
+Q81,BK_15,CT,PELVIS,What structure is labeled 1?,Urinary bladder
+Q82,BK_16,CT,PELVIS,"Which region appears more hyperdense on this CT image, the area labeled 1 or the region indicated by the arrow tip?",Region indicated by the arrow tip
+Q83,BK_17,CT,THORAX,What structure is indicated by the tip of the arrow?,Esophagus
+Q84,BK_18,MRI,BRAIN,Which label corresponds to the right lateral ventricle?,Label A
+Q85,BK_19,MRI,HEAD/NECK,Which label corresponds to the left maxillary sinus?,Label 4
+Q86,BK_19,MRI,HEAD/NECK,What structure is labeled 3?,Left ethmoid air cells
+Q87,BK_19,MRI,HEAD/NECK,"Which structure is located more superiorly in this image, the left ethmoid air cells or the left maxillary sinus?",Left ethmoid air cells
+Q88,BK_20,MRI,BRAIN,What structure is indicated by the arrow?,Right superior temporal gyrus
+Q89,BK_21,MRI,BRAIN,What structure is indicated by the arrow?,Superior sagittal sinus
+Q90,BK_22,MRI,BRAIN,Which label  corresponds to the corpus callosum?,Label 1
+Q91,BK_22,MRI,BRAIN,What structure is labeled 3?,Pons
+Q92,BK_22,MRI,BRAIN,Which label corresponds to the cerebellum?,Label 4
+Q93,BK_22,MRI,BRAIN,"Which imaging plane is shown in this MRI image, axial, coronal, or sagittal?",Sagittal
+Q94,BK_23,MRI,BRAIN,Which label corresponds to the splenium of the corpus callosum?,Label D
+Q95,BK_24,MRI,BRAIN,What lobe of the brain is indicated by the arrow?,Temporal lobe
+Q96,BK_25,CT,THORAX,Which label corresponds to the right humeral head in this image?,Label 1
+Q97,BK_26,CT,ABDOMEN,What organ is indicated by the arrow?,Spleen
+Q98,BK_27,CT,THORAX,Which label corresponds to the ascending aorta in this image?,Label A
+Q99,BK_27,CT,THORAX,What structure is labeled C?,Left pulmonary artery
+Q100,BK_28,CT,THORAX,What structure is labeled 1?,Apical segment of the right upper lobe
+Q101,BK_28,CT,THORAX,Which label corresponds to the trachea?,Label 2
+Q102,BK_29,CT,THORAX,What structure is indicated by the arrow?,Right main bronchus
+Q103,BK_30,CT,THORAX,What structure is indicated by the arrow?,Body of sternum
+Q104,BK_31,CT,THORAX,What structure is indicated by the arrow?,Descending thoracic aorta
+Q105,BK_32,CT,ABDOMEN,What structure is indicated by the arrow?,Inferior vena cava
+Q106,BK_33,CT,THORAX,What structure is indicated by the arrow?,Right mammary gland
+Q107,BK_34,CT,BRAIN,What structure is indicated by the arrow?,Left frontal lobe
+Q108,BK_35,CT,ABDOMEN,Which numbered structure represents the right adrenal gland?,2
+Q109,BK_36,CT,ABDOMEN,Which organ is labeled C?,Stomach
+Q110,BK_37,CT,BRAIN,Which label corresponds to the right optic nerve?,2
+Q111,BK_38,CT,BRAIN,Which structure is indicated by the arrow?,Right lateral ventricle
+Q112,BK_39,CT,ABDOMEN,What structure is indicated by the arrow?,Left ureter
+Q113,BK_40,CT,ABDOMEN,Which label corresponds to the right kidney?,2
+Q114,BK_41,CT,ABDOMEN,Which label corresponds to the left lobe of the liver?,B
+Q115,BK_41,CT,ABDOMEN,Which labeled liver lobe occupies a larger area in this image?,A
+Q116,BK_42,CT,PELVIS,Which structure is indicated by the arrow?,Prostate gland
+Q117,ES_01,CT,CHEST,What is the structure labeled A?,Right Pulmonary Artery (RPA)
+Q118,ES_01,CT,CHEST,What is the structure labeled B?,Left Pulmonary Artery (LPA)
+Q119,ES_02,MRI,BREAST,What is the structure indicated by red arrow?,Pectoralis Muscle
+Q120,ES_02,MRI,BREAST,What is the structure indicated by blue arrow?,Nipple/Areolar Region
+Q121,ES_03,CT,ABDOMEN AND PELVIS,What is the structure labeled A?,Iliacus Muscle
+Q122,ES_03,CT,ABDOMEN AND PELVIS,What is the structure labeled B?,Psoas Major Muscle
+Q123,ES_03,CT,ABDOMEN AND PELVIS,What is the structure indicated by red circle?,Hip Joint
+Q124,ES_04,CT,ABDOMEN,What is the structure labeled A?,Liver
+Q125,ES_04,CT,ABDOMEN,What is the structure labeled B?,Right Kidney
+Q126,ES_04,CT,ABDOMEN,What is the structure labeled C?,Left Kidney
+Q127,ES_04,CT,ABDOMEN,What is the structure labeled D?,Stomach
+Q128,ES_04,CT,ABDOMEN,What is the structure labeled E?,Small Bowel Loops
+Q129,ES_05,CT,ABDOMEN,What is the structure painted in red?,Abdominal Aorta
+Q130,ES_05,CT,ABDOMEN,What is the structure painted in blue?,Inferior Vena Cava
+Q131,ES_05,CT,ABDOMEN,What is the structure labeled P?,Pancreas
+Q132,ES_06,CT,ABDOMEN,What is the structure labeled L?,Liver
+Q133,ES_06,CT,ABDOMEN,What is the structure labeled G?,Gallbladder
+Q134,ES_06,CT,ABDOMEN,What is the structure labeled S?,Spleen
+Q135,ES_07,MRI,SPINE,What is the structure painted in red?,Spinal Cord
+Q136,ES_07,MRI,SPINE,What is the structure indicated by yellow circle?,Vertebra
+Q137,ES_07,MRI,SPINE,What is the structure indicated by blue arrow?,Anterior Longitudinal Ligament
+Q138,ES_08,CT,PELVIS,What is the structure painted in red?,Pubic Symphysis
+Q139,ES_08,CT,PELVIS,What is the structure labeled A?,Ischium
+Q140,ES_08,CT,PELVIS,What is the structure labeled B?,Femoral Head
+Q141,ES_09,CT,PELVIS,What is the structure indicated by red star?,Rectum
+Q142,ES_09,CT,PELVIS,What is the structure indicated by yellow star?,Bladder
+Q143,ES_10,X-RAY,WRIST,What is the structure labeled A?,Radius
+Q144,ES_10,X-RAY,WRIST,What is the structure labeled B?,Ulna
+Q145,ES_10,X-RAY,WRIST,What is the structure labeled C?,Scaphoid
+Q146,ES_10,X-RAY,WRIST,What is the structure labeled D?,Lunate
+Q147,ES_10,X-RAY,WRIST,What is the structure labeled F?,Capitate
+Q148,ES_10,X-RAY,WRIST,What is the structure labeled E?,Hamate
+Q149,ES_11,X-RAY,HAND,What is the structure indicated by blue star?,Metacarpal Bones
+Q150,ES_11,X-RAY,HAND,What is the structure indicated by yellow star?,Proximal Phalanges
+Q151,ES_11,X-RAY,HAND,What is the structure indicated by red star?,Middle Phalanges
+Q152,ES_11,X-RAY,HAND,What is the structure indicated by green star?,Distal Phalanges
+Q153,ES_12,CT,CHEST,What is the structure labeled A?,Superior Vena Cava
+Q154,ES_12,CT,CHEST,What is the structure labeled B?,Ascedinding Aorta
+Q155,ES_12,CT,CHEST,What is the structure labeled C?,Pulmonary Trunk
+Q156,ES_12,CT,CHEST,What is the structure labeled D?,Descending Aorta
+Q157,ES_13,X-RAY,HAND,What is the view of the structure shown in the image?,Lateral Hand X-Ray
+Q158,ES_14,X-RAY,HAND,What is the structure indicated by blue arrow?,MCP
+Q159,ES_14,X-RAY,HAND,What is the structure indicated by yellow arrow?,DIP
+Q160,ES_14,X-RAY,HAND,What is the structure indicated by red arrow?,PIP
+Q161,ES_14,X-RAY,HAND,What is the structure indicated by green arrow?,Carpometacarpal Joint
+Q162,ES_15,MRI,PROSTATE,What is the structure painted in red?,Peripheral Zone
+Q163,ES_16,MRI,HEAD,What is the structure indicated by blue star?,Cerebellum
+Q164,ES_16,MRI,HEAD,What is the structure indicated by red star?,Fourth Ventricle
+Q165,ES_16,MRI,HEAD,What is the structure indicated by pink star?,Eye
+Q166,ES_17,MRI,PROSTATE,What is the structure painted in blue?,Transitional Zone
+Q167,ES_18,MRI,PROSTATE,What is the structure indicated by yellow arrow?,Rectum
+Q168,ES_19,MRI,HEAD,What is the structure indicated by yellow star?,Pons
+Q169,ES_19,MRI,HEAD,What is the structure indicated by green star?,Temporal Lobe
+Q170,ES_19,MRI,HEAD,What is the structure indicated by red arrow?,Cerebellopontine Angle
+Q171,ES_20,MRI,PELVIS,What is the structure labeled A?,Bladder
+Q172,ES_20,MRI,PELVIS,What is the structure labeled B?,Uterus
+Q173,ES_20,MRI,PELVIS,What is the structure labeled C?,Rectum
+Q174,ES_21,MRI,PELVIS,What is the structure indicated by red arrow?,Pouch of Douglas (Rectouterine Pouch)
+Q175,ES_21,MRI,PELVIS,What is the structure indicated by red star?,Pubic Symphysis
+Q176,ES_21,MRI,PELVIS,What is the structure indicated by blue star?,Vagina
+Q177,KQ_1,X-RAY,CHEST,What is the structure indicated by the red arrow?,PICC
+Q178,KQ_1,X-RAY,CHEST,What is the structure indicated by the blue arrow?,Rib
+Q179,KQ_1,X-RAY,CHEST,What is the structure indicated by the green arrow?,Clavicle
+Q180,KQ_2,X-RAY,CHEST,What is the structure indicated by the red oval?,EKG clip
+Q181,KQ_2,X-RAY,CHEST,What is the finding indicated by the green oval?,Subcutaneous emphysema
+Q182,KQ_2,X-RAY,CHEST,What is the finding indicated by the yellow arrow?,Pneumothorax
+Q183,KQ_2,X-RAY,CHEST,What is the structure indicated by the blue arrow?,Endotracheal tube
+Q184,KQ_3,X-RAY,CHEST,What anatomical location does the tip of the structure indicated by the red arrow project over?,Superior cavoatrial junction
+Q185,KQ_3,X-RAY,CHEST,What is the structure indicated by the blue arrow?,Growth plate / physis
+Q186,KQ_3,X-RAY,CHEST,What is the structure indicated by the green arrow?,Humerus
+Q187,KQ_3,X-RAY,CHEST,Is this patient likely above or below the age of 18?,Below
+Q188,KQ_4,X-RAY,CHEST,What is being shown at the chest tube at the location of the red arrow?,Side port
+Q189,KQ_4,X-RAY,CHEST,What is the structure indicated by the blue arrow?,Internal jugular venous catheter
+Q190,KQ_4,X-RAY,CHEST,What is the structure indicated by the green arrow?,Enteric tube
+Q191,KQ_4,X-RAY,CHEST,What is the structure indicated by the yellow arrow?,EKG lead
+Q192,KQ_4,X-RAY,CHEST,How many chest tubes are present in the patient?,Two
+Q193,KQ_5,X-RAY,CHEST,What is the structure indicated by the red arrow?,Suture anchor
+Q194,KQ_5,X-RAY,CHEST,What is the structure indicated by the blue arrow?,Trachea
+Q195,KQ_5,X-RAY,CHEST,What is the structure indicated by the green arrow?,Spinous process
+Q196,KQ_5,X-RAY,CHEST,How many central venous catheters project over the SVC?,Two
+Q197,KQ_6,X-RAY,CHEST,What is the structure indicated by the red oval?,Pacemaker battery pack
+Q198,KQ_6,X-RAY,CHEST,What is the structure indicated by the yellow arrow?,Median strenotomy wire
+Q199,KQ_6,X-RAY,CHEST,What is the structure indicated by the green arrow?,CABG marker
+Q200,KQ_6,X-RAY,CHEST,What is the structure indicated by the blue arrow?,Pacemaker lead
+Q201,EM_35,MRI,BREAST,Which breast is labeled as A?,Right Breast
+Q202,EM_36,MRI,BREAST,Which breast is labeled as B?,Left Breast
+Q203,EM_37,MRI,BREAST,What is the structure indicated by white arrow?,Vessel
+Q204,EM_38,MRI,BREAST,Tell which color represents what: Purple area,Pectoralis Muscle
+Q205,EM_39,MRI,BREAST,What is the structure indicated by white arrow?,Lymph node
+Q206,EM_39,MRI,BREAST,What is the location of the structure indicated by the white arrow?,Axilla
+Q207,EM_40,MRI,BREAST,"Tell which color represents what: Blue area, Green area, Yellow area","Blue area: Nipple, Green area: Skin, Yellow area:  Glandular (Mammary) Tissue"
+Q208,EM_41,MRI,BREAST,What is the area indicated by white stars?,Fat tissue
+Q209,EM_42,MRI,BREAST,Tell the name of muscle painted with blue color,Pectoralis Minor
+Q210,EM_42,MRI,BREAST,Tell the name of muscle painted with red color,Pectoralis Major
+Q211,EM_43,MRI,BREAST,"In which plane is this breast MRI obtained (axial, coronal, or sagittal)?",Coronal
+Q212,EM_43,MRI,BREAST,"In the coronal image, what is the clock-face position of the lesion marked with a star?",11' oclock
+Q213,EM_44,MRI,BREAST,What is the structure labeled A?,Right breast
+Q214,EM_44,MRI,BREAST,What is the structure labeled B?,Liver
+Q215,EM_44,MRI,BREAST,What is the structure labeled C?,Left Breast
+Q216,EM_44,MRI,BREAST,What is the structure labeled D?,Left ventricle of heart
+Q217,EM_45,X-RAY,BREAST,Which projection is this (MLO or CC)?,MLO
+Q218,EM_45,X-RAY,BREAST,Which breast is being imaged (right or left)?,Left
+Q219,EM_45,X-RAY,BREAST,What structure is indicated by the white circle?,Calcification
+Q220,EM_45,X-RAY,BREAST,What do the structures indicated by the arrows represent?,Vessel
+Q221,EM_45,X-RAY,BREAST,Which anatomical structure is outlined in red?,Pectoralis Muscle
+Q222,EM_46,X-RAY,BREAST,Which projection is this (MLO or CC)?,CC
+Q223,EM_46,X-RAY,BREAST,Which breast is being imaged (right or left)?,Left
+Q224,EM_46,X-RAY,BREAST,In which quadrant is the lesion marked with a star located?,Outer
+Q225,EM_46,X-RAY,BREAST,In which quadrant is the circled lesion located?,Inner
+Q226,EM_46,X-RAY,BREAST,Which structure is indicated by the yellow marking?,Nipple 
+Q227,EM_47,X-RAY,BREAST,Which projection is this (MLO or CC)?,MLO
+Q228,EM_47,X-RAY,BREAST,Which breast is being imaged?,Right
+Q229,EM_47,X-RAY,BREAST,In which quadrant is the structure labeled A located?,Upper
+Q230,EM_47,X-RAY,BREAST,In which quadrant is the structure labeled B located?,Lower
+Q231,EM_48,X-RAY,BREAST,Which structure is located more posteriorly (closer to the chest wall)?,A
+Q232,EM_48,X-RAY,BREAST,Which structure is closer to the nipple?,B
+Q233,EM_49,X-RAY,BREAST,What structure is indicated by the black arrow?,Lymph node
+Q234,EM_49,X-RAY,BREAST,What is the location of the structure indicated by the black arrow?,Axilla
+Q235,EM_49,X-RAY,BREAST,What does the red-outlined region represent?,Glandular (Mammary) Tissue
+Q236,EM_49,X-RAY,BREAST,What structure is outlined in yellow?,Nipple areolar complex
+Q237,EM_50,X-RAY,BREAST,Which projection is this (CC or MLO)?,CC
+Q238,EM_50,X-RAY,BREAST,What structure is indicated by the white arrow?,Nipple
+Q239,EM_50,X-RAY,BREAST,What is the structure indicated by the yellow circle?,Calcification
+Q240,EM_50,X-RAY,BREAST,What does the red line represent?,Vessel
+Q241,EM_50,X-RAY,BREAST,What structure is outlined by the green contour?,Skin
+Q242,EM_50,X-RAY,BREAST,Is the yellow-circled finding located in the inner or outer breast?,Outer
+Q243,EM_50,X-RAY,BREAST,"Is the lesion located in the anterior, middle, or posterior third?",Posterior third
+Q244,EM_51,X-RAY,BREAST,What is indicated by the black arrow?,Clips Material
+Q245,EM_51,X-RAY,BREAST,What is the most likely explanation for the red arrow-marked finding?,Operational skin retraction and distortion
+Q246,EM_52,X-RAY,BREAST,What does region A represent?,Retromammarian fat
+Q247,EM_52,X-RAY,BREAST,What does region B represent?,Glandular (Mammary) Tissue
+Q248,EM_52,X-RAY,BREAST,"Which region is denser, A or B?",B
+Q249,EM_52,X-RAY,BREAST,Which region appears radiolucent (darker)?,A
+Q250,EM_52,X-RAY,BREAST,What does the yellow line represent?,Transition between fatty and fibroglandular tissue
+Q251,EM_52,X-RAY,BREAST,Is region B more anterior or posterior compared to A?,More anterior
+Q252,EM_52,X-RAY,BREAST,Is region A closer to the chest wall?,Yes
+Q253,ES_22,X-RAY,HAND,Is this a left or right hand,Left
+Q254,ES_22,X-RAY,HAND,Do you detect any evidence of acute fracture?,No
+Q255,ES_22,X-RAY,HAND,Identify the radiographic projection,Lateral Hand X-Ray
+Q256,ES_23,X-RAY,SHOULDER,Is this a left or right shoulder radiograph?,Right shoulder
+Q257,ES_23,X-RAY,SHOULDER,Identify the specific type of orthopedic hardware present in this image,Humeral hemiarthroplasty
+Q258,ES_24,MRI,SPINE,Identify the anatomical structure marked by the red star.,Vertebral Body
+Q259,ES_24,MRI,SPINE,Identify the anatomical structure marked by the yellow star.,Spinous Process
+Q260,ES_24,MRI,SPINE,Describe the signal intensity of the lesion within the red circle relative to the normal-appearing bone marrow,Hypointense
+Q261,ES_24,MRI,SPINE,Is the pathology circled in red located anterior or posterior to the spinous process marked by the yellow star?,Anterior
+Q262,ES_25,X-RAY,HEAD,Identify the anatomical landmark marked by the yellow star.,External occipital protuberance
+Q263,ES_25,X-RAY,HEAD,What is the structure indicated by red star?,Mandible
+Q264,ES_25,X-RAY,HEAD,What is the structure indicated by blue star?,Maxilla
+Q265,ES_25,X-RAY,HEAD,Identify the anatomical region enclosed by the red circle.,Skull base
+Q266,ES_25,X-RAY,HEAD,Is the structure marked by the blue star located superior or inferior to the structure marked by the red star?,Superior
+Q267,ES_25,X-RAY,HEAD,Is the landmark marked by the yellow star located anterior or posterior to the skull base?,Anterior
+Q268,ES_26,X-RAY,CERVICAL,Is the surgical fixation hardware positioned anterior or posterior to the vertebral bodies?,Anterior
+Q269,ES_26,X-RAY,CERVICAL,What is the structure indicated by yellow star?,Anterior cervical plate/screws
+Q270,ES_26,X-RAY,CERVICAL,What is the structure indicated by blue star?,Axis
+Q271,ES_26,X-RAY,CERVICAL,What is the structure indicated by red star?,Hyoid bone
+Q272,ES_26,X-RAY,CERVICAL,Is the structure marked by the blue star superior or inferior to the surgical hardware marked by the yellow star?,Superior
+Q273,ES_26,X-RAY,CERVICAL,Is the structure marked by the red star located anterior or posterior to the cervical vertebral bodies?,Anterior
+Q274,ES_27,X-RAY,FEMUR,Is the orthopedic hardware located superior or inferior to the mid-shaft of the femur?,Inferior
+Q275,ES_27,X-RAY,FEMUR,Is there a orthopedic hardware in image?,Yes
+Q276,ES_27,X-RAY,FEMUR,What is the structure indicated by red star?,Femur
+Q277,ES_28,X-RAY,FEMUR,"Based on the radiographic marker, is this the left or right hip?",Right
+Q278,ES_28,X-RAY,FEMUR,What is the joint indicated by red star?,Coxofemoral Joint
+Q279,ES_28,X-RAY,FEMUR,What is the structure indicated by blue star?,Femoral Neck
+Q280,ES_28,X-RAY,FEMUR,What is the structure indicated by green star?,Greater Trochanter
+Q281,ES_29,X-RAY,CHEST,What is the structure indicated by green star?,Acromion
+Q282,ES_29,X-RAY,CHEST,What is the structure indicated by blue star?,Scapula
+Q283,ES_30,X-RAY,PELVIS,What is the structure indicated by green star?,Right Coxofemoral Joint
+Q284,ES_30,X-RAY,PELVIS,What is the structure indicated by yellow star?,Femoral Neck
+Q285,ES_30,X-RAY,PELVIS,What is the structure indicated by red star?,Pubic Symphysis
+Q286,ES_30,X-RAY,PELVIS,What is the structure indicated by red circle?,Sacrum
+Q287,ES_30,X-RAY,PELVIS,What is the bone indicated by yellow circle?,Femur
+Q288,ES_30,X-RAY,PELVIS,Is the right hip joint located lateral or medial to the pubic symphysis?,Lateral
+Q289,ES_31,MRI,SPINE,What is the structure indicated by red star?,Vertebral Body
+Q290,ES_31,MRI,SPINE,What is the structure indicated by yellow star?,Intervertebral Disc
+Q291,ES_31,MRI,SPINE,What is the structure indicated by red circle?,Sacrum
+Q292,ES_31,MRI,SPINE,Which spinal part is indicated by yellow circle?,Cauda equina
+Q293,ES_31,MRI,SPINE,Is the thecal sac located anterior or posterior to the vertebral bodies?,Posterior
+Q294,ES_31,MRI,SPINE,What is the view of the imaging?,Sagittal
+Q295,ES_32,MRI,SPINE,What is the view of the imaging?,Axial
+Q296,ES_32,MRI,SPINE,What is the structure indicated by red star?,Paraspinal Muscles
+Q297,ES_32,MRI,SPINE,What is the structure indicated by blue star?,Vertebral Body
+Q298,ES_32,MRI,SPINE,What is the structure indicated by red star?,Right Psoas Major Muscle
+Q299,ES_32,MRI,SPINE,What is the structure indicated by yellow star?,Thecal Sac
+Q300,ES_32,MRI,SPINE,Is the structure marked by the red star located on the patient's right or left side?,Right
